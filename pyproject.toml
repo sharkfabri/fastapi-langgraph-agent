@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.115.12",
-    "langchain>=0.3.25",
+    "langchain>=0.3.30",
     "langchain-core>=0.3.58",
     "langchain-openai>=0.3.16",
     "langfuse>=2.60.2",
